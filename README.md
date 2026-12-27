@@ -15,3 +15,5 @@ E-commerce sales and profitability analysis using Excel, PostgreSQL and Power BI
 
 ### 4. Shipping & Delivery Performance
 ![Shipping & Delivery Performance](Shipping%20%26%20Delivery%20Performance.png)
+
+![Shipping & Delivery Performance](Shipping%20%26%20Delivery%20Performance.png)
