@@ -4,6 +4,8 @@ E-commerce sales and profitability analysis using Excel, PostgreSQL and Power BI
 
 ## Power BI Dashboard
 
+## Power BI Dashboard
+
 ### 1. Executive Sales & Profit Overview
 ![Executive Overview](Executive_Overview.png)
 
@@ -14,7 +16,7 @@ E-commerce sales and profitability analysis using Excel, PostgreSQL and Power BI
 ![Customer & Regional Analysis](Customer_Regional_Analysis.png)
 
 ### 4. Shipping & Delivery Performance
-![Shipping & Delivery Performance](Shipping%20%26%20Delivery%20Performance.png)
+![Shipping Performance](Shipping_Performance.png)
 
 ## Key Business Insights
 
